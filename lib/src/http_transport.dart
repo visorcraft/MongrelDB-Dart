@@ -58,7 +58,7 @@ class HttpTransport {
     }
     client = HttpClient()
       ..idleTimeout = idleTimeout
-      ..userAgent = 'mongreldb-dart/0.69.2';
+      ..userAgent = 'mongreldb-dart/0.69.3';
     _client = client;
     return client;
   }
